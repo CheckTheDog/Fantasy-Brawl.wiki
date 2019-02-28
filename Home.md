@@ -5,7 +5,7 @@
 
 Game Title is a Battle Royale game that features intense action in a PvP map. 4 players have to give their best in order to survive the struggle! Moreover, each player is in control of a totally different hero each with its own characteristics and special ability! Get ready warrior! A fierce battle against the strongest is about to begin!
 
-# We are CheckTheDog
+<img src="https://github.com/project2-tmp/Base_Code/blob/master/docs/Wiki/Home/Team_Name.png" >
 
 <img src="https://github.com/project2-tmp/Base_Code/blob/master/docs/Wiki/Home/logo.png">
 <img src="https://github.com/project2-tmp/Base_Code/blob/master/docs/Wiki/Home/CatchPhrase.png">
