@@ -11,28 +11,28 @@ Game Title is a Battle Royale game that features intense action in a PvP map. 4 
 
 A pleasure! We are a team of 8 university students of UPC Barcelona with a clear mindset, turning our game into a one of a kind experience! To do so, each member helds its own responsibility, which in turn allows the team to work efficiently and effectively towards our goal, making this game a reality! Know the team!
 
-* Team Lead: Aitor Simona 
+### Team Lead: Aitor Simona 
 Github account: [AitorSimona](https://github.com/AitorSimona)
 
-* Code: Didac Romero
+### Code: Didac Romero
 Github account: [DidacRomero](https://github.com/DidacRomero)
 
-* Code: Marc Garcia
+### Code: Marc Garcia
 Github account: [marcgreig](https://github.com/marcgreig)
 
-* Management: Vladislav Bulantsev
+### Management: Vladislav Bulantsev
 Github account: [vlaad96](https://github.com/vlaad96)
 
-* Art & Audio: Roger Sànchez
+### Art & Audio: Roger Sànchez
 Github account: [RogerJimbo](https://github.com/RogerJimbo)
 
-* Design: Jacobo Galofré
+### Design: Jacobo Galofré
 Github account: [sherzock](https://github.com/sherzock)
 
-* UI: Òscar Larios
+### UI: Òscar Larios
 Github account: [Megaoski](https://github.com/Megaoski)
 
-* QA: Pol Bosch
+### QA: Pol Bosch
 Github account: [OhCaXulu](https://github.com/OhCaXulu)
 
 [Twitter account, Website Link]
@@ -40,22 +40,22 @@ Github account: [OhCaXulu](https://github.com/OhCaXulu)
 # INDEX
 
 
-### [Home](https://github.com/project2-tmp/Base_Code/wiki)
+* [Home](https://github.com/project2-tmp/Base_Code/wiki)
 
-### [The Original Game](https://github.com/project2-tmp/Base_Code/wiki/1.-The-original-game:-Final-Fantasy-Tactics)
+* [The Original Game](https://github.com/project2-tmp/Base_Code/wiki/1.-The-original-game:-Final-Fantasy-Tactics)
 
-### [Game Design Document](https://github.com/project2-tmp/Base_Code/wiki/2.-Game-Design-Document)
+* [Game Design Document](https://github.com/project2-tmp/Base_Code/wiki/2.-Game-Design-Document)
 
-### [User Interface Document](https://github.com/project2-tmp/Base_Code/wiki/3.-User-Interface-Document)
+* [User Interface Document](https://github.com/project2-tmp/Base_Code/wiki/3.-User-Interface-Document)
 
-### [Audio Bible](https://github.com/project2-tmp/Base_Code/wiki/4.-Audio-Bible)
+* [Audio Bible](https://github.com/project2-tmp/Base_Code/wiki/4.-Audio-Bible)
 
-### [Art Bible](https://github.com/project2-tmp/Base_Code/wiki/5.-Art-Bible)
+* [Art Bible](https://github.com/project2-tmp/Base_Code/wiki/5.-Art-Bible)
 
-### [Tech Design Document](https://github.com/project2-tmp/Base_Code/wiki/6.-Tech-Design-Document)
+* [Tech Design Document](https://github.com/project2-tmp/Base_Code/wiki/6.-Tech-Design-Document)
 
-### [QA Plan](https://github.com/project2-tmp/Base_Code/wiki/7.-QA-Plan)
+* [QA Plan](https://github.com/project2-tmp/Base_Code/wiki/7.-QA-Plan)
 
-### [Production Plan](https://github.com/project2-tmp/Base_Code/wiki/8.-Production-Plan)
+* [Production Plan](https://github.com/project2-tmp/Base_Code/wiki/8.-Production-Plan)
 
 - License.
