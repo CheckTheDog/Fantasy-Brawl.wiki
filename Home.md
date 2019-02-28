@@ -58,6 +58,11 @@ A pleasure! We are a team of 8 university students of UPC Barcelona with a clear
 
 * [Production Plan](https://github.com/project2-tmp/Base_Code/wiki/8.-Production-Plan)
 
+# SOCIAL
+
+Caught your interest? Follow us on twitter! Weekly updates on the game's development are on their way!
+
+![](Base_Code/docs/Wiki/Home/twitter_logo.png) [Twitter](https://twitter.com/dog_check?lang=es)
 
 # License
 
