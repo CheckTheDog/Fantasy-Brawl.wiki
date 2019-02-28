@@ -35,7 +35,7 @@ A pleasure! We are a team of 8 university students of UPC Barcelona with a clear
 **QA:** _Pol Bosch_
 * Github account: [OhCaXulu](https://github.com/OhCaXulu)
 
-[Twitter account, Website Link]
+[Website Link]
 
 # INDEX
 
@@ -62,7 +62,9 @@ A pleasure! We are a team of 8 university students of UPC Barcelona with a clear
 
 Caught your interest? Follow us on twitter! Weekly updates on the game's development are on their way!
 
-![](Base_Code/docs/Wiki/Home/twitter_logo.png) [Twitter](https://twitter.com/dog_check?lang=es)
+<img src="https://github.com/project2-tmp/Base_Code/blob/master/docs/Wiki/Home/twitter_logo.png" width="100" height="100">
+
+* [Twitter](https://twitter.com/dog_check?lang=es)
 
 # License
 
