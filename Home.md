@@ -11,28 +11,28 @@ Game Title is a Battle Royale game that features intense action in a PvP map. 4 
 
 A pleasure! We are a team of 8 university students of UPC Barcelona with a clear mindset, turning our game into a one of a kind experience! To do so, each member helds its own responsibility, which in turn allows the team to work efficiently and effectively towards our goal, making this game a reality! Know the team!
 
-### Team Lead
+### Team Lead: Aitor Simona 
 Github account: [AitorSimona](https://github.com/AitorSimona)
 
-### Code
+### Code: Didac Romero
 Github account: [DidacRomero](https://github.com/DidacRomero)
 
-### Code
+### Code: Marc Garcia
 Github account: [marcgreig](https://github.com/marcgreig)
 
-### Management
+### Management: Vladislav Bulantsev
 Github account: [vlaad96](https://github.com/vlaad96)
 
-### Art & Audio
+### Art & Audio: Roger Sànchez
 Github account: [RogerJimbo](https://github.com/RogerJimbo)
 
-### Design
+### Design: Jacobo Galofré
 Github account: [sherzock](https://github.com/sherzock)
 
-### UI
+### UI: Òscar Larios
 Github account: [Megaoski](https://github.com/Megaoski)
 
-### QA
+### QA: Pol Bosch
 Github account: [OhCaXulu](https://github.com/OhCaXulu)
 
 
