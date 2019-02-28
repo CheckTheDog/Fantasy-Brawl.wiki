@@ -1,4 +1,4 @@
-## Get Ready Warriors!
+###  Get Ready Warriors!
 # Game Title
 
 [Game Logo]
