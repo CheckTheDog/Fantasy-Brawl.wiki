@@ -35,6 +35,7 @@ Github account: [Megaoski](https://github.com/Megaoski)
 ### QA: Pol Bosch
 Github account: [OhCaXulu](https://github.com/OhCaXulu)
 
+[Twitter account, Website Link]
 
 - And the index of sections.
 - License.
