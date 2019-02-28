@@ -7,7 +7,10 @@ Game Title is a Battle Royale game that features intense action in a PvP map. 4 
 
 # We are CheckTheDog
 
-[Team Photo, Logo]
+<img src="https://github.com/project2-tmp/Base_Code/blob/master/docs/Wiki/Home/logo.png">
+<img src="https://github.com/project2-tmp/Base_Code/blob/master/docs/Wiki/Home/CatchPhrase.png">
+
+[Team Photo]
 
 A pleasure! We are a team of 8 university students of UPC Barcelona with a clear mindset, turning our game into a one of a kind experience! To do so, each member helds its own responsibility, which in turn allows the team to work efficiently and effectively towards our goal, making this game a reality! Know the team!
 
