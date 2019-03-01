@@ -69,7 +69,7 @@ Caught your interest? Follow us on twitter! Weekly updates on the game's develop
 <img src="https://github.com/project2-tmp/Base_Code/blob/master/docs/Wiki/Home/twitter_logo.png" width="100" height="100">
 
 * [Twitter](https://twitter.com/dog_check?lang=es)
-<a href="https://twitter.com/dog_check?lang=es" rel="some text">![Twitter](https://github.com/project2-tmp/Base_Code/blob/master/docs/Wiki/Home/twitter_logo.png)]</a>
+<a href="https://twitter.com/dog_check?lang=es" rel="some text">![Twitter](https://github.com/project2-tmp/Base_Code/blob/master/docs/Wiki/Home/twitter_logo.png)width="100" height="100"]</a>
 
 # License
 
