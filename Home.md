@@ -1,7 +1,7 @@
 ###  Get Ready Warriors!
 # Game Title
 
-[Game Logo]
+[Fantasy Brawl]
 
 Game Title is a Battle Royale game that features intense action in a PvP map. 4 players have to give their best in order to survive the struggle! Moreover, each player is in control of a totally different hero each with its own characteristics and special ability! Get ready warrior! A fierce battle against the strongest is about to begin!
 
