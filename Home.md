@@ -38,34 +38,33 @@ A pleasure! We are a team of 8 university students of UPC Barcelona with a clear
 **QA:** _Pol Bosch_
 * Github account: [OhCaXulu](https://github.com/OhCaXulu)
 
-[Website Link]
 
 # INDEX
 
 
-* [Home](https://github.com/project2-tmp/Base_Code/wiki)
+* [Home](https://github.com/CheckTheDog/Fantasy-Brawl/wiki)
 
-* [The Original Game](https://github.com/project2-tmp/Base_Code/wiki/1.-The-original-game:-Final-Fantasy-Tactics)
+* [The Original Game](https://github.com/CheckTheDog/Fantasy-Brawl/wiki/1.-The-original-game:-Final-Fantasy-Tactics)
 
-* [Game Design Document](https://github.com/project2-tmp/Base_Code/wiki/2.-Game-Design-Document)
+* [Game Design Document](https://github.com/CheckTheDog/Fantasy-Brawl/wiki/2.-Game-Design-Document)
 
-* [User Interface Document](https://github.com/project2-tmp/Base_Code/wiki/3.-User-Interface-Document)
+* [User Interface Document](https://github.com/CheckTheDog/Fantasy-Brawl/wiki/3.-User-Interface-Document)
 
-* [Audio Bible](https://github.com/project2-tmp/Base_Code/wiki/4.-Audio-Bible)
+* [Audio Bible](https://github.com/CheckTheDog/Fantasy-Brawl/wiki/4.-Audio-Bible)
 
-* [Art Bible](https://github.com/project2-tmp/Base_Code/wiki/5.-Art-Bible)
+* [Art Bible](https://github.com/CheckTheDog/Fantasy-Brawl/wiki/5.-Art-Bible)
 
-* [Tech Design Document](https://github.com/project2-tmp/Base_Code/wiki/6.-Tech-Design-Document)
+* [Tech Design Document](https://github.com/CheckTheDog/Fantasy-Brawl/wiki/6.-Tech-Design-Document)
 
-* [QA Plan](https://github.com/project2-tmp/Base_Code/wiki/7.-QA-Plan)
+* [QA Plan](https://github.com/CheckTheDog/Fantasy-Brawl/wiki/7.-QA-Plan)
 
-* [Production Plan](https://github.com/project2-tmp/Base_Code/wiki/8.-Production-Plan)
+* [Production Plan](https://github.com/CheckTheDog/Fantasy-Brawl/wiki/8.-Production-Plan)
 
 # SOCIAL
 
 Caught your interest? Follow us on twitter! Weekly updates on the game's development are on their way!
 
-<a href="https://twitter.com/dog_check?lang=es" rel="some text" >![Twitter](https://github.com/project2-tmp/Base_Code/blob/master/docs/Wiki/Home/twitter_logo.png)</a>
+<a href="https://twitter.com/dog_check?lang=es" rel="some text" >![Twitter](https://github.com/CheckTheDog/Fantasy-Brawl/blob/master/docs/Wiki/Home/twitter_logo.png)</a>
 
 # License
 
