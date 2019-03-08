@@ -6,9 +6,9 @@ Fantasy Brawl is a Battle Royale game that features intense action in a PvP map.
 
 
 
-<p align="center"><img src="https://github.com/project2-tmp/Base_Code/blob/master/docs/Wiki/Home/logo.png"></p>
-<p align="center"><img src="https://github.com/project2-tmp/Base_Code/blob/master/docs/Wiki/Home/Team_Name.png" ></p>
-<p align="center"><img src="https://github.com/project2-tmp/Base_Code/blob/master/docs/Wiki/Home/CatchPhrase.png"></p>
+<p align="center"><img src="https://github.com/CheckTheDog/Fantasy-Brawl/blob/master/docs/Wiki/Home/logo.png"></p>
+<p align="center"><img src="https://github.com/CheckTheDog/Fantasy-Brawl/blob/master/docs/Wiki/Home/Team_Name.png" ></p>
+<p align="center"><img src="https://github.com/CheckTheDog/Fantasy-Brawl/blob/master/docs/Wiki/Home/CatchPhrase.png"></p>
 
 [Team Photo]
 
