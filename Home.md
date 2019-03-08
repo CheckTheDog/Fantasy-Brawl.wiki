@@ -10,7 +10,7 @@ Fantasy Brawl is a Battle Royale game that features intense action in a PvP map.
 <p align="center"><img src="https://github.com/CheckTheDog/Fantasy-Brawl/blob/master/docs/Wiki/Home/Team_Name.png" ></p>
 <p align="center"><img src="https://github.com/CheckTheDog/Fantasy-Brawl/blob/master/docs/Wiki/Home/CatchPhrase.png"></p>
 
-[Team Photo]
+<p align="center"><img src="https://github.com/CheckTheDog/Fantasy-Brawl/blob/master/docs/Wiki/Home/Team_photo.jpeg"></p>
 
 A pleasure! We are a team of 8 university students of UPC Barcelona with a clear mindset, turning our game into a one of a kind experience! To do so, each member helds its own responsibility, which in turn allows the team to work efficiently and effectively towards our goal, making this game a reality! Know the team!
 
