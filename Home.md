@@ -91,7 +91,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
-[Next page ->](https://github.com/project2-tmp/Base_Code/wiki/1.-The-original-game:-Final-Fantasy-Tactics)
+[Next page ->](https://github.com/CheckTheDog/Fantasy-Brawl/wiki/1.-The-original-game:-Final-Fantasy-Tactics)
 
 ***
 
